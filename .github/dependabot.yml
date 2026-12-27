@@ -6,6 +6,11 @@
 version: 2
 updates:
   - package-ecosystem: "npm" # See documentation for possible values
+    directory: "/proj-01/" # Location of package manifests
+    schedule:
+      interval: "daily"
+      
+  - package-ecosystem: "npm" # See documentation for possible values
     directory: "/vue-01/" # Location of package manifests
     schedule:
-      interval: "daily" 
+      interval: "weekly"
