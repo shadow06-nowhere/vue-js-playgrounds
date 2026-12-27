@@ -7,3 +7,5 @@
 1. git merge
 2. git rebase
 ```
+
+## check commit in 2nd branch
